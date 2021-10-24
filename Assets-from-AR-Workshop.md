@@ -1,4 +1,4 @@
-# Assets from AR Workshop
+# Introduction
 
 ## AR with self
 
